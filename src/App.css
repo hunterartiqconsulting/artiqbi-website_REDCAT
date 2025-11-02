@@ -1,0 +1,109 @@
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+.prose ul li {
+  margin-bottom: 0.35rem !important;
+  line-height: 1.5 !important;
+}
+/* --- Force bullet lists to appear on customer-facing pages --- */
+.prose ul,
+.content-block ul,
+.prose ol,
+.content-block ol {
+  list-style-position: outside !important;
+  list-style-type: disc !important;
+  padding-left: 1.5rem !important;
+  margin: 0.75rem 0 !important;
+}
+
+.prose ol,
+.content-block ol {
+  list-style-type: decimal !important;
+}
+/* =========================================================
+   Global fix for ReactQuill Read-Only text (Bubble theme)
+   ========================================================= */
+.ql-container.ql-bubble .ql-editor {
+  font-size: 1.125rem !important;     /* Tailwind text-lg (≈18px) */
+  line-height: 1.75rem !important;
+  color: #1f2937 !important;          /* gray-800 */
+  text-align: left !important;
+}
+
+.ql-container.ql-bubble .ql-editor p,
+.ql-container.ql-bubble .ql-editor li {
+  margin-bottom: 0.5rem !important;
+}
+
+.ql-container.ql-bubble .ql-editor strong {
+  font-weight: 600 !important;
+}
+
+.ql-container.ql-bubble .ql-editor h1 {
+  font-size: 1.5rem !important;
+  margin-bottom: 0.75rem !important;
+}
+
+.ql-container.ql-bubble .ql-editor h2 {
+  font-size: 1.25rem !important;
+  margin-bottom: 0.5rem !important;
+}
+/* --- Force larger readable text for Quill read-only bubble theme --- */
+:root .ql-container.ql-bubble .ql-editor {
+  font-size: 1.125rem !important;   /* ≈ 18px */
+  line-height: 1.75rem !important;
+  color: #1f2937 !important;        /* Tailwind gray-800 */
+  text-align: left !important;
+}
+
+:root .ql-container.ql-bubble .ql-editor p,
+:root .ql-container.ql-bubble .ql-editor li {
+  margin-bottom: 0.5rem !important;
+}
+
+:root .ql-container.ql-bubble .ql-editor strong {
+  font-weight: 600 !important;
+}
+
+:root .ql-container.ql-bubble .ql-editor ul {
+  list-style-type: disc !important;
+  margin-left: 1.5rem !important;
+}
+
+
+
+
+
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}

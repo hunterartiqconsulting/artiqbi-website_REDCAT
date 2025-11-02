@@ -1,0 +1,61 @@
+/* Clean read-only Quill display (no borders or boxes) */
+.quill-display .ql-container {
+  border: none !important;
+  background: transparent !important;
+  font-size: 1.125rem; /* Tailwind text-lg */
+  line-height: 1.75rem;
+  color: #374151; /* Tailwind gray-700 */
+}
+
+.quill-display .ql-editor {
+  padding: 0 !important;
+}
+
+/* Paragraph spacing */
+.quill-display .ql-editor p {
+  margin-bottom: 1rem;
+}
+
+/* Bold text styling */
+.quill-display .ql-editor strong {
+  color: #111827; /* Tailwind gray-900 */
+  font-weight: 600;
+}
+
+/* Remove placeholder artifacts */
+.quill-display .ql-editor.ql-blank::before {
+  display: none !important;
+}
+
+/* ✅ LIST SUPPORT (this is what fixes your issue) */
+.quill-display .ql-editor ul,
+.quill-display .ql-editor ol {
+  margin: 0 0 1rem 1.5rem;
+  padding-left: 1.25rem;
+}
+
+.quill-display .ql-editor ul {
+  list-style-type: disc;
+}
+
+.quill-display .ql-editor ol {
+  list-style-type: decimal;
+}
+
+.quill-display .ql-editor li {
+  margin-bottom: 0.35rem;
+}
+
+/* ✅ Support for dark background sections (like the integrations area) */
+.bg-\[\#0a1f44\] .quill-display .ql-editor {
+  color: #ffffff;
+}
+
+.bg-\[\#0a1f44\] .quill-display .ql-editor ul,
+.bg-\[\#0a1f44\] .quill-display .ql-editor ol {
+  color: #ffffff;
+}
+
+.bg-\[\#0a1f44\] .quill-display .ql-editor strong {
+  color: #ffffff;
+}
